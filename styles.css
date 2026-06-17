@@ -1,0 +1,77 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* galaxia */
+    background: linear-gradient(
+        135deg,
+        #050816,
+        #120136,
+        #3b0a57,
+        #0f3460,
+        #000000
+    );
+
+    background-size: 400% 400%;
+    animation: galaxia 15s ease infinite;
+    color: rgb(255, 255, 255);
+}
+
+header{
+    text-align: center;
+    padding: 20px;
+}
+
+/* Contenedor */
+.container{
+    display: flex;
+    flex-wrap: wrap;  /*Evita el desbordamiento: Por defecto (nowrap), los elementos se comprimen o
+     se salen de la pantalla. Al usar wrap, saltan a una nueva línea automáticamente */
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+}
+
+/* TARJETAS */
+.product{
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    backdrop-filter: blur(8px);
+
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+
+    text-align: center;
+
+    box-shadow: 0px 0px 15px rgba(255,255,255,0.2);
+}
+
+/* las imagnes */
+.product img{
+    width: 100%;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+/* Pecios */
+.price{
+    font-size: 25px;
+    color: #00ffcc;
+    font-weight: bold;
+}
+
+/* Botones*/
+button{
+    background: #6a00ff;
+    color: rgb(48, 1, 1);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #9d4edd;
+}
